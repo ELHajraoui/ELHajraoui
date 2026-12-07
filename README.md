@@ -62,7 +62,7 @@ February 2026 – September 2026
 
 ## Education
 
-**Licentiate Degree in Humanities** — Hassan II University (2015–2020)
+**Systems and Network Administration** — [Université du Littoral Côte d’Opale (ULCO)](https://www.univ-littoral.fr/), France
 
 ## Connect
 
