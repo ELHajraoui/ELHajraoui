@@ -1,0 +1,6 @@
+event_id,username,source_ip
+4625,lab-user,192.0.2.10
+4625,lab-user,192.0.2.10
+4624,lab-user,192.0.2.10
+4625,LAB-USER,192.0.2.10
+4625,another-user,192.0.2.20
