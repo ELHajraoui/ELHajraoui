@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Hamza El Hajraoui — Cybersecurity and IT Support</title>
+  <desc id="desc">A navy profile banner with a teal shield and circuit-inspired lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1426"/>
+      <stop offset="1" stop-color="#172d42"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="230" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#56d6c7" stroke-width="2" opacity=".2">
+    <path d="M690 20h100l44 44h146M730 210h94l44-44h112M840 0v28l48 48h95M855 230v-26l36-36"/>
+    <circle cx="690" cy="20" r="4"/><circle cx="730" cy="210" r="4"/>
+  </g>
+  <rect x="44" y="40" width="5" height="151" rx="2.5" fill="#56d6c7"/>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif">
+    <text x="70" y="67" font-size="16" fill="#80dfd1" font-weight="600" letter-spacing="3">PROFESSIONAL PORTFOLIO</text>
+    <text x="68" y="120" font-size="43" font-weight="700" fill="#f1f5f9">Hamza El Hajraoui</text>
+    <text x="70" y="157" font-size="24" fill="#d1e2ed">Cybersecurity · IT Support</text>
+    <text x="70" y="186" font-size="16" fill="#9ab7cc">Security operations  /  Networking  /  Troubleshooting</text>
+  </g>
+  <g transform="translate(818 48)" fill="none" stroke="#56d6c7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M65 0 120 22v42c0 36-22 61-55 78C32 125 10 100 10 64V22Z" fill="#122e3b"/>
+    <path d="M65 13 108 30v34c0 29-16 49-43 64C38 113 22 93 22 64V30Z" opacity=".45"/>
+    <rect x="44" y="58" width="42" height="34" rx="5"/>
+    <path d="M52 58V48a13 13 0 0 1 26 0v10"/>
+    <circle cx="65" cy="72" r="3" fill="#56d6c7"/><path d="M65 75v7"/>
+  </g>
+</svg>
