@@ -23,19 +23,20 @@ I'm interested in entry-level roles in security operations, IT support, and help
 
 | Area | Skills and tools |
 | :--- | :--- |
-| **Cybersecurity** | Security fundamentals, authentication, access control, firewall and IDS/IPS concepts, common web vulnerabilities |
+| **Cybersecurity** | Security fundamentals, authentication, access control, firewall and IDS/IPS concepts, SQL injection and cross-site scripting (XSS) fundamentals |
 | **Security monitoring** | Splunk, Wireshark, log analysis and network traffic analysis fundamentals |
-| **IT support** | Windows, macOS, hardware and software troubleshooting, network connectivity, end-user support |
-| **Networking** | TCP/IP fundamentals, wireless connectivity, basic network administration |
+| **IT support** | Windows, macOS, hardware/software troubleshooting, end-user support, backups, mobile device management fundamentals |
+| **Networking** | TCP/IP fundamentals, wireless connectivity, basic network administration, network printers |
 | **Scripting & systems** | Python fundamentals, Linux fundamentals |
 
 ## Cybersecurity projects
 
-| Project | Documentation |
-| :--- | :--- |
-| **Active Directory Home Lab** | Project write-up not yet published in this portfolio. |
+| Project | Focus | Status |
+| :--- | :--- | :--- |
+| [Active Directory Home Lab](projects/active-directory-home-lab/) | Identity management, DNS, Group Policy, security auditing | Lab guide; deployment pending |
+| [Windows Security Log Triage](projects/security-log-triage/) | Python, event analysis, failed-logon review | Runnable learning example with synthetic data and tested code |
 
-This portfolio is intended to document hands-on learning, lab configurations, troubleshooting steps, and security observations as project write-ups become available.
+Project documentation separates proposed lab exercises, illustrative data, and verified results. It does not contain real customer information or credentials.
 
 ## Certifications & training
 
@@ -47,6 +48,7 @@ This portfolio is intended to document hands-on learning, lab configurations, tr
 | Certified in Cybersecurity Specialization | Coursera |
 | Introduction to Cyber Security Specialization | Coursera |
 | Splunk Search Expert 101 | Splunk |
+| Telstra Cybersecurity virtual job simulation | Forage |
 | Applied Cybersecurity & Introduction to Cybersecurity | UMP6 MDA |
 
 ## Professional experience
@@ -57,6 +59,10 @@ February 2026 – September 2026
 - Provided technical support to Rogers wireless customers in English and French.
 - Assisted customers with wireless service and connectivity troubleshooting.
 - Communicated technical solutions clearly while working toward service and performance objectives.
+
+## Education
+
+**Licentiate Degree in Humanities** — Hassan II University (2015–2020)
 
 ## Connect
 
