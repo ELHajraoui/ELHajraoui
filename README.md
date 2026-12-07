@@ -51,7 +51,7 @@ This portfolio is intended to document hands-on learning, lab configurations, tr
 
 ## Professional experience
 
-**Bilingual Wireless Technician — IO Solutions**  
+**Bilingual Wireless Technician — Rogers Communications** (via IO Solutions)  
 February 2026 – September 2026
 
 - Provided technical support to Rogers wireless customers in English and French.
